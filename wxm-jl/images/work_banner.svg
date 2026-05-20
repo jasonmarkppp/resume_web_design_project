@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="430" viewBox="0 0 680 430">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fde68a"/><stop offset="1" stop-color="#fbcfe8"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-opacity=".16"/></filter></defs>
+<rect width="680" height="430" rx="32" fill="url(#g)"/>
+<rect x="58" y="68" width="564" height="294" rx="28" fill="rgba(255,255,255,.82)" filter="url(#s)"/>
+<circle cx="155" cy="155" r="56" fill="#fff"/><text x="155" y="173" text-anchor="middle" font-family="Arial" font-size="58" fill="#42526e">AD</text>
+<text x="240" y="150" font-family="Arial,Microsoft YaHei" font-size="42" font-weight="700" fill="#253047">电商Banner</text>
+<text x="240" y="205" font-family="Arial,Microsoft YaHei" font-size="24" fill="#5f6b85">促销视觉与文案排版</text>
+<rect x="240" y="248" width="300" height="18" rx="9" fill="#fff" opacity=".9"/><rect x="240" y="282" width="220" height="18" rx="9" fill="#fff" opacity=".75"/>
+</svg>
